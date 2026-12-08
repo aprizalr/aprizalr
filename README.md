@@ -28,16 +28,5 @@ Software Creator behind **[AprizalDEp](https://aprizaldep.my.id)** — turning i
 
 ---
 
-#### Core Stack
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,rust,laravel,php,cpp,tailwind,mysql,sqlite,firebase,arduino,figma&theme=dark&perline=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,rust,laravel,php,cpp,tailwind,mysql,sqlite,firebase,arduino,figma&theme=light&perline=7" />
-    <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,rust,laravel,php,cpp,tailwind,mysql,sqlite,firebase,arduino,figma&theme=dark&perline=7" alt="Core Tech Stack" />
-  </picture>
-</p>
-
----
 
 <sub>Full archive & contact at <a href="https://aprizaldep.my.id/en">aprizaldep.my.id</a></sub>
