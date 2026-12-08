@@ -28,16 +28,5 @@ Software Creator di balik **[AprizalDEp](https://aprizaldep.my.id)** — membang
 
 ---
 
-#### Teknologi Utama
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,rust,laravel,php,cpp,tailwind,mysql,sqlite,firebase,arduino,figma&theme=dark&perline=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,rust,laravel,php,cpp,tailwind,mysql,sqlite,firebase,arduino,figma&theme=light&perline=7" />
-    <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,rust,laravel,php,cpp,tailwind,mysql,sqlite,firebase,arduino,figma&theme=dark&perline=7" alt="Teknologi Utama" />
-  </picture>
-</p>
-
----
 
 <sub>Arsip lengkap & kontak di <a href="https://aprizaldep.my.id">aprizaldep.my.id</a></sub>
